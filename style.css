@@ -1,0 +1,154 @@
+body {
+  background-color: #fdfcec;
+  margin: 0;
+  margin: 0;
+  padding: 0;
+}
+
+nav{
+  background-color: rgb(0, 0, 0);
+  padding: 1%;
+  border-style: none;
+  border-radius: 0;
+  margin-top: 0;
+  font-size: large;
+}
+
+.navbar {
+  list-style: none;       
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;    
+}
+
+.navbar a {
+  display: block;        
+  padding: 5px 40px; /*height and width*/   
+  color: rgb(255, 255, 255);           
+  text-decoration: none; 
+}
+
+.navbar a:hover {
+  color: rgba(255, 255, 255, 1);
+  cursor: pointer;
+}
+
+.ascii_art{
+  display: flex;
+  padding: 0%;
+  margin: 0%;
+  border: none;
+  color: rgba(120, 12, 12, 1) ;
+  font-size: 2vw;
+  font-weight: 1000;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  width: 99vw;
+  height: 100vh;
+}
+
+footer{
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  padding: 1%;
+  border-style: none;
+  border-radius: 0;
+  margin-top: 0;
+}
+
+footer a{
+  color:rgb(255, 255, 255);
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer a:hover{
+  text-decoration: underline;
+}
+
+button{
+  border: 5px solid;
+  border-color: rgb(250, 184, 109);
+  color: rgb(0, 0, 0);
+  background-color: rgb(250, 184, 109);
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: large;
+}
+
+.download_txt{
+  font-size: x-large;
+  font-weight: 400;
+}
+
+.download_button{
+  border: 5px solid;
+  border-color: rgb(250, 184, 109);
+  color: rgb(0, 0, 0);
+  background-color: rgb(250, 184, 109);
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: large;
+  width: 41ch;
+}
+
+.download_button_div{
+  display: inline-block;
+  padding: 1%;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+form{
+  padding: 3%;
+  font-size: large;
+}
+
+input{
+  display: block;
+  width: 100%;
+  border-radius: 5px;
+  padding: 5px;
+  background-color: rgb(233, 233, 233);
+}
+
+textarea{
+  display: block;
+  width: 100%;
+  height: 80px;
+  border-radius: 5px;
+  padding: 5px;
+  background-color: rgb(233, 233, 233);
+  resize: none;
+}
+
+input:hover{
+  cursor: pointer;
+}
+
+textarea:hover{
+  cursor: pointer;
+}
+
+.download_feedback{
+  text-align: center; /* centers the whole block */
+}
+
+#Download{
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 20%;
+}
+
+#Feedback_form{
+  display: inline-block;
+  vertical-align: top;
+  width: 40%;
+}
